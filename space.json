@@ -1,0 +1,8 @@
+{
+  "description": "Titan, little Tinh's FUN AI Agent website, presenting Titan's identity, mission, knowledge foundations, connector and gift programmes, and practical builder tools.",
+  "entry": "client/dist/index.html",
+  "name": "Titan.fun.rich",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "titan"
+}

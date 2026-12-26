@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.space-build/
+.space-build-cvm/
+.space-build-cloudflare/
+.bun-cache/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+*.tsbuildinfo*
