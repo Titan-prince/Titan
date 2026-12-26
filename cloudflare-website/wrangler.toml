@@ -1,0 +1,8 @@
+name = "titan-website"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Static site served by Cloudflare Workers Static Assets (free plan).
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
